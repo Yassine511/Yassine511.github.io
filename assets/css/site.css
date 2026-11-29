@@ -303,10 +303,17 @@ a.card:hover .card__media img { transform: scale(1.03); }
 [data-theme="dark"] .theme-toggle .i-sun { display: block; }
 [data-theme="dark"] .theme-toggle .i-moon { display: none; }
 .nav__toggle { display: none; }
+.cta-short { display: none; }
 @media (max-width: 767px) {
   .nav__links { display: none; }
   .nav__actions { margin-left: auto; }
   .nav__toggle { display: inline-grid; }
+}
+/* Phones: the bar keeps brand, "CV & video" and the menu; the theme toggle moves into the menu. */
+@media (max-width: 479px) {
+  .cta-long, .nav__actions .theme-toggle { display: none; }
+  .cta-short { display: inline; }
+  .nav__cta { padding: 0 14px; }
 }
 .drawer {
   position: fixed; inset: var(--nav-h) 0 0; z-index: 49; padding: var(--s-6) var(--gutter) var(--s-7);
@@ -322,6 +329,7 @@ a.card:hover .card__media img { transform: scale(1.03); }
 }
 .drawer a.drawer__link[aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px; }
 .drawer .btn { margin-top: var(--s-5); width: 100%; }
+.drawer .drawer__theme { order: 1; margin-top: 0; }
 
 .footer { background: var(--bg); border-top: 1px solid var(--line); }
 .footer__cta { padding-block: var(--section-y) var(--s-8); display: grid; justify-items: center; text-align: center; gap: var(--s-4); }

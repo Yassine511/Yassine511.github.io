@@ -319,13 +319,14 @@ def head(title, desc, path, current=None):
     <nav class="nav__links" aria-label="Main">{links}</nav>
     <div class="nav__actions">
       <button class="icon-btn theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark theme">{icon("moon", "i i-moon")}{icon("sun", "i i-sun")}</button>
-      <a class="btn btn--primary btn--sm nav__cta" href="{{P}}resume.html"{resume_cur}>Resume &amp; video</a>
+      <a class="btn btn--primary btn--sm nav__cta" href="{{P}}resume.html"{resume_cur}><span class="cta-long">Resume</span><span class="cta-short">CV</span> &amp; video</a>
       <button class="icon-btn nav__toggle" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open the menu">{icon("menu")}</button>
     </div>
   </div>
 </header>
 <div class="drawer" id="drawer">
   <nav aria-label="Mobile">{drawer}</nav>
+  <button class="btn theme-toggle drawer__theme" type="button" aria-pressed="false" aria-label="Switch to dark theme">{icon("moon", "i i-moon")}{icon("sun", "i i-sun")}Light or dark theme</button>
   <a class="btn btn--primary" href="{{P}}{CV}" download>{icon("down", "i i-down")}Download the CV</a>
 </div>
 <main id="main" tabindex="-1">
