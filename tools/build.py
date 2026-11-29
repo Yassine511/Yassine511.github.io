@@ -308,7 +308,7 @@ def head(title, desc, path, current=None):
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="{{P}}assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="{{P}}assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{{P}}assets/css/site.css">
+<link rel="stylesheet" href="{{P}}assets/css/site.css?v=2">
 <script>(function(){{var d=document.documentElement;d.classList.add('js');setTimeout(function(){{d.classList.add('is-ready')}},700);try{{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){{d.dataset.theme=t;var m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='light'?'#ffffff':'#0a0a0a';}}}}catch(e){{}}}})()</script>
 </head>
 <body>
