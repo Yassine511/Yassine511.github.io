@@ -1,0 +1,91 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=1.22cm,top=0.85cm,bottom=0.7cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\titleformat{\section}{\bfseries}{}{0pt}{\MakeUppercase}[\vspace{-1pt}\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+\setlist[itemize]{leftmargin=1.1em,itemsep=0.5pt,topsep=0pt,parsep=0pt,label=\textbullet}
+\newcommand{\entry}[2]{\textbf{#1}\hfill #2\\}
+\renewcommand{\baselinestretch}{1.0}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Yassine El Gares}\\[1pt]
+Computer Systems Engineering Student\\
+\href{mailto:yassine.elgares@medtech.tn}{yassine.elgares@medtech.tn} \textbar{} +216 28 039 101 \textbar{} Tunisia \textbar{} \href{https://www.linkedin.com/in/yassine-el-gares-a9b354291/}{LinkedIn} \textbar{} \href{https://github.com/Yassine511}{GitHub}
+\end{center}
+\vspace{-1ex}
+\section*{Profile}
+Fourth-year Computer Systems Engineering student at MEDTECH. Hands-on experience with real-time firmware on ESP32 and STM32, sensor acquisition, power design and safety-critical embedded logic, plus LLM applications and evaluation. Aiming to specialize in edge computing and IoT.
+
+\section*{Education}
+\entry{Mediterranean Institute of Technology -- MEDTECH}{Tunis, Tunisia}
+Computer Systems Engineering, Fourth Year (five-year integrated engineering programme)\\
+\textit{Relevant coursework:} Signals and Systems, Feedback Control Systems, Electronic Devices and Circuits, Electrical Circuits, Real-Time Embedded Systems, Computer Organization and Design, Electromagnetism, Probability and Statistics\\
+\textit{In progress (Fall 2026):} Digital Signal Processing, Advanced Digital Systems, Computer Networks
+
+\smallskip
+\entry{Bourguiba Pioneer High School of Tunis}{Tunis, Tunisia}
+Science Baccalaureate \hfill 2023
+
+\section*{Projects}
+\entry{Hydroponics Monitoring System}{\textbf{ESP32-S3, FreeRTOS, C, KiCad}}
+\textit{Firmware Lead \textbar{} Electrical and PCB Design Contributor}
+\begin{itemize}
+\item Developed the complete firmware on a \textbf{real-time operating system (RTOS)}: drivers for 7 sensors (pH, nutrient level, water and air temperature, air quality, light, water level), in-app calibration and a Bluetooth LE link to a desktop app.
+\item Contributed to the power design: automatic switchover from USB power to a Li-Po battery backup, with a current budget estimating \textbf{about 23\,h} of backup runtime.
+\item Contributed to the design of the 2-layer PCB in KiCad, carrying the microcontroller, sensor connectors and power stages, through to fabrication-ready files.
+\item Built fail-safe behaviour: outputs start switched off, shut down if a sensor stops responding, and the safety logic runs on its own processor core so wireless activity cannot delay it.
+\end{itemize}
+\entry{Home Guard -- Autonomous Home Safety Robot}{\textbf{STM32, C}}
+\vspace{-2.2ex}
+\begin{itemize}
+\item Developed an STM32 robot in C that scans indoor spaces and collects environmental readings to detect hazards.
+\item Integrated STM32 drivers for distance, gas, environmental, Wi-Fi and motor-control modules, sending data over Tailscale to a remote system for analysis and alerts.
+\end{itemize}
+\entry{Secure Fit -- Smart Bicycle Lock}{\textbf{Raspberry Pi, Figma}}
+\textit{Team Member \textbar{} Winner, MEDTECH Project of the Year}
+\begin{itemize}
+\item Built a working app-controlled smart bicycle lock, driven by a Raspberry Pi and a web interface designed in Figma.
+\end{itemize}
+\entry{Health Station -- Health Monitoring System}{\textbf{ESP32, Raspberry Pi}}
+\textit{Team Leader \textbar{} 3rd Place, MEDTECH Project of the Year}
+\begin{itemize}
+\item Led the team building a prototype that monitors \textbf{5 indicators}: heart rate, ECG, SpO\textsubscript{2}, temperature, pill intake.
+\item Split the system into ESP32 acquisition and Raspberry Pi processing (storage, dashboard, mobile sync, alerts).
+\end{itemize}
+
+\section*{Experience}
+\entry{Teamwill Consulting}{Tunis, Tunisia}
+AI Software Engineering Intern \textbar{} \textbf{Python}, \textbf{FastAPI}, \textbf{LangGraph}, \textbf{React}, \textbf{PostgreSQL} \hfill June 2026 -- July 2026
+\begin{itemize}
+\item Built an ISO/IEC 42001 (AI management system) conformity platform: a LangGraph pipeline with hybrid retrieval (BM25 + vector search) and an LLM judge that assesses policy documents against 65 requirements.
+\item Designed a deterministic checker that must find each LLM-quoted passage verbatim in the source, or the finding abstains; on the held-out test set, \textbf{no unlocatable citation was shown to users}.
+\item Evaluated it on a held-out gold set with confidence intervals; scores use only human-confirmed findings.
+\end{itemize}
+\entry{GTI Financial Software}{Tunis, Tunisia}
+Software Engineering Intern \textbar{} \textbf{Spring Boot}, \textbf{PostgreSQL}, \textbf{Angular}, \textbf{JWT} \hfill June 2025 -- July 2025
+\begin{itemize}
+\item Developed E-Credit platform features: credit requests, application review workflows and status tracking.
+\item Implemented Spring Boot REST APIs over PostgreSQL with JWT authentication, connected to Angular screens.
+\end{itemize}
+\entry{3S GlobalNet}{Tunis, Tunisia}
+Network Infrastructure Intern \hfill July 2024 -- August 2024
+\begin{itemize}
+\item Completed an introductory internship focused on observing day-to-day IT support and enterprise network operations.
+\item Documented basic networking concepts, support ticket handling, and workplace practices through guided shadowing.
+\end{itemize}
+
+\section*{Technical Skills}
+\textbf{Programming:} C, Python, Java, TypeScript, SQL\\
+\textbf{Embedded:} ESP32, STM32, Raspberry Pi, FreeRTOS, I\textsuperscript{2}C, 1-Wire, ADC, Bluetooth, PlatformIO, KiCad\\
+\textbf{Software \& AI:} LangGraph, RAG, FastAPI, Spring Boot, React, Angular, PostgreSQL, Docker, Git, Linux
+
+\section*{Languages}
+\textbf{Arabic:} Native \hfill \textbf{French:} Professional working proficiency \hfill \textbf{English:} Professional working proficiency
+\end{document}

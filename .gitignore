@@ -1,0 +1,11 @@
+# working material, not part of the site
+ymz.github.io-main/
+.taste-skill/
+.impeccable/review/
+.impeccable/mocks/
+.claude/
+_backup-2026-11-28/
+_unused-assets/
+.impeccable/
+node_modules/
+shot_*.png

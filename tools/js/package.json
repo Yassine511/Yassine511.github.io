@@ -1,0 +1,17 @@
+{
+  "name": "portfolio-js",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild model-viewer.src.js --bundle --splitting --minify --format=esm --target=es2020 --outdir=../../assets/js/mv --entry-names=model-viewer --chunk-names=[name]-[hash] --legal-comments=eof",
+    "prebuild": "node -e \"require('fs').rmSync('../../assets/js/mv',{recursive:true,force:true})\""
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "esbuild": "^0.25.0",
+    "meshoptimizer": "^1.3.0",
+    "three": "0.187.0"
+  }
+}

@@ -1,0 +1,14 @@
+# GitHub Pages: publish the site files only, not the working notes.
+exclude:
+  - README.md
+  - PRODUCT.md
+  - DESIGN.md
+  - VIDEO-SCRIPT.md
+  - PHOTO-PROMPT.md
+  - docs/
+  - tools/
+  - ymz.github.io-main/
+  - _backup-2026-11-28/
+  - _unused-assets/
+  - .taste-skill/
+  - .impeccable/

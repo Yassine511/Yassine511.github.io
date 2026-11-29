@@ -1,0 +1,20 @@
+<!doctype html>
+<!-- Renders a poster (the still shown before the 3D loads) from the same camera as the live viewer.
+     Used by make-poster.sh: headless Chrome screenshots this page with a transparent background.
+     ?src=<glb path from the site root>&w=1600&h=1000&mode=full|hero -->
+<html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:transparent;overflow:hidden}
+.mv,.mv__stage{width:100vw;height:100vh}
+.mv__stage{position:relative}
+.mv__canvas{position:absolute;inset:0;width:100%;height:100%}
+.mv__poster,.mv__status,.mv__pins{display:none}
+</style></head><body>
+<div class="mv" data-mode="poster"><div class="mv__stage"><img class="mv__poster" alt=""><div class="mv__pins"></div><p class="mv__status"></p></div></div>
+<script>
+const q = new URLSearchParams(location.search);
+const el = document.querySelector('.mv');
+el.dataset.model = q.get('src');
+el.dataset.fit = q.get('fit') || '';
+</script>
+<script type="module" src="../../assets/js/mv/model-viewer.js"></script>
+</body></html>
