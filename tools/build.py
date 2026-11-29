@@ -308,7 +308,7 @@ def head(title, desc, path, current=None):
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="{{P}}assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="{{P}}assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{{P}}assets/css/site.css?v=2">
+<link rel="stylesheet" href="{{P}}assets/css/site.css?v=3">
 <script>(function(){{var d=document.documentElement;d.classList.add('js');setTimeout(function(){{d.classList.add('is-ready')}},700);try{{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){{d.dataset.theme=t;var m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='light'?'#ffffff':'#0a0a0a';}}}}catch(e){{}}}})()</script>
 </head>
 <body>
@@ -319,7 +319,7 @@ def head(title, desc, path, current=None):
     <nav class="nav__links" aria-label="Main">{links}</nav>
     <div class="nav__actions">
       <button class="icon-btn theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark theme">{icon("moon", "i i-moon")}{icon("sun", "i i-sun")}</button>
-      <a class="btn btn--primary btn--sm nav__cta" href="{{P}}resume.html"{resume_cur}><span class="cta-long">Resume</span><span class="cta-short">CV</span> &amp; video</a>
+      <a class="btn btn--primary btn--sm nav__cta" href="{{P}}resume.html"{resume_cur}><span><span class="cta-long">Resume</span><span class="cta-short">CV</span> &amp; video</span></a>
       <button class="icon-btn nav__toggle" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open the menu">{icon("menu")}</button>
     </div>
   </div>
