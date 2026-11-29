@@ -644,7 +644,7 @@ def home():
     body = f"""
   <section class="hero" aria-labelledby="hero-h">
     <div class="wrap hero__inner" data-enter>
-      <figure class="hero__portrait">{img("assets/img/portrait.webp", "Portrait of " + NAME, 960, 1200, lazy="high", sizes="(max-width: 479px) 120px, 148px")}</figure>
+      <figure class="hero__portrait"><img src="assets/img/portrait-face-600.webp" srcset="assets/img/portrait-face-300.webp 300w, assets/img/portrait-face-600.webp 600w, assets/img/portrait-face-1080.webp 1080w" sizes="(max-width: 479px) 120px, 148px" alt="Portrait of {NAME}" width="600" height="600" fetchpriority="high" decoding="async"></figure>
       <h1 id="hero-h">{NAME}</h1>
       <p class="hero__role">Computer Systems Engineering student · MEDTECH, Tunis</p>
       <p class="hero__bio">I'm a fourth-year engineering student who enjoys turning ideas into working prototypes, from the electronics and the code inside them to the apps people use. Together with my teammates, I've reached the MEDTECH Project Day podium twice. I've also interned in AI, finance software and networking, and I'm heading toward edge computing and IoT.</p>
@@ -1096,7 +1096,7 @@ def about():
     body = f"""
 <section class="page-head" aria-labelledby="page-h">
   <div class="wrap about-strip">
-    <figure class="portrait">{img("assets/img/portrait.webp", "Portrait of " + NAME, 960, 1200, lazy="high", sizes="(max-width: 899px) min(90vw, 420px), (max-width: 1240px) 38vw, 470px")}</figure>
+    <figure class="portrait"><img src="assets/img/portrait.webp" srcset="assets/img/portrait-400.webp 400w, assets/img/portrait-800.webp 800w, assets/img/portrait.webp 960w, assets/img/portrait-1440.webp 1440w" sizes="(max-width: 899px) min(90vw, 420px), (max-width: 1240px) 38vw, 470px" alt="Portrait of {NAME}" width="960" height="1200" fetchpriority="high" decoding="async"></figure>
     <div class="about-strip__text" data-enter>
 
       <h1 id="page-h">Hi, I'm Yassine.</h1>
@@ -1120,10 +1120,7 @@ def about():
 
 
 def resume():
-    # VIDEO RÉSUMÉ: when the video is ready, replace the <div class="video-slot"> block below with ONE of:
-    #   YouTube:  <div class="video-slot"><iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Video résumé of Yassine El Gares" allow="encrypted-media; picture-in-picture" allowfullscreen style="width:100%;height:100%;border:0"></iframe></div>
-    #   MP4 file: <div class="video-slot"><video controls preload="metadata" poster="assets/img/portrait.jpg" style="width:100%;height:100%"><source src="assets/video/video-resume.mp4" type="video/mp4"></video></div>
-    # then run: python tools/build.py
+    # VIDEO RÉSUMÉ: assets/video/video-resume.mp4 (portrait 1080x1920). To swap it, replace that file and rebuild.
     body = page_head("Resume and video.", f"The one-page CV to download or read here, updated {UPDATED}, and a short video introduction.") + f"""
 <section class="section section--tight" id="cv" aria-labelledby="h-cv">
   <div class="wrap">
@@ -1136,10 +1133,12 @@ def resume():
 </section>
 <section class="section section--alt" id="video" aria-labelledby="h-video">
   <div class="wrap">
-    {section_head("Video résumé", "About 90 seconds in my own words: who I am, the project I am proudest of, and what I want to work on next.", "h-video")}
-    <div class="video-slot">
-      {img("assets/img/health-team.webp", "", 1800, 1350, "50% 55%", sizes="(max-width: 1240px) 60vw, 800px")}
-      <div class="video-slot__text"><p>The video résumé is being recorded.</p><p>It will play here. Until then, the CV above and the case studies tell the same story in more detail.</p></div>
+    {section_head("Video résumé", "One minute in my own words: who I am, what I build, and what I want to work on next.", "h-video")}
+    <div class="video-slot video-slot--portrait">
+      <video controls playsinline preload="metadata" poster="assets/img/portrait-1440.webp" width="1080" height="1920" aria-label="Video résumé of {NAME}">
+        <source src="assets/video/video-resume.mp4" type="video/mp4">
+        <p>Your browser cannot play this video. <a class="link" href="assets/video/video-resume.mp4">Download the video résumé</a>.</p>
+      </video>
     </div>
   </div>
 </section>

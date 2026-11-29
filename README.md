@@ -34,11 +34,10 @@ The design and its rules are in `DESIGN.md`; the redesign reasoning is in `docs/
 The hydroponics board is a real export of the team's KiCad project. To add another board or rebuild the viewer,
 follow `docs/adding-3d-models.md` (needs Node: `cd tools/js && npm install`).
 
-## Add the video résumé
+## Replace the video résumé
 
-1. Upload the video to YouTube (unlisted is fine) or put an `.mp4` in `assets/video/`.
-2. In `tools/build.py`, function `resume()`, follow the comment at its top.
-3. Run `python tools/build.py`.
+The video is `assets/video/video-resume.mp4` (portrait, 1080x1920), embedded by `resume()` in `tools/build.py`.
+Replace the file (keep it under 100 MB, GitHub's limit), then run `python tools/build.py`.
 
 ## Update the CV
 
